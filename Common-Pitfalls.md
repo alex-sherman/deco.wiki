@@ -1,6 +1,11 @@
 DECO was designed to be as simple as possible, but there are still a few gotchas when using it.
 Here's a list of some ways to try to avoid some common pitfalls.
 
+## In general
+* Keep it simple
+* Do everything with square bracket operations: `obj[key] = value`
+* Apply the decorators to functions in the module global namespace, not class methods
+
 ## In the @concurrent decorator
 * Pass everything in, don't use global variables (may change in the future)
 * Only mutate things with square brackets, meaning avoid using the following
