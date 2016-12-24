@@ -16,6 +16,9 @@ def process_data_set(data_set):
 
 It's important to notice here that in the first line of `process_data_set` we don't call `.get()` on the results. It's critical that we initiate all the calls to `process` first, rather than waiting on each result one at a time.
 
+### Simplified Usage
+If dealing with `conccurent_results` seems to complicated continue reading on the side bar section for `@sychronized` which can greatly simplify concurrent programming with deco.
+
 ### Custom parameters
 Any arguments passed to the `@concurrent` constructor will be passed to the constructor of the concurrency backend (usually Pool, [whose documentation is here](https://docs.python.org/2/library/multiprocessing.html#module-multiprocessing.pool))
 
