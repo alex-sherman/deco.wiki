@@ -37,4 +37,4 @@ def process_data_set(data_set):
 ```
 
 ### Unsupported Cases
-When `@synchronized` detects that the function it is applied to contains an unsupported usage of `@concurrent` functions it will raise an exception. There are also some caveats and unsupported uses that the decorator cannot detect. Most of these corner cases are due to indirect references to data that is either modified or used by `@concurrent` functions. A list of some of these common pitfalls can be found here.
+When `@synchronized` detects that the function it is applied to contains an unsupported usage of `@concurrent` functions it will raise an exception. There are also some caveats and unsupported uses that the decorator cannot detect. Most of these corner cases are due to indirect references to data that is either modified or used by `@concurrent` functions. A list of some of these common pitfalls can be found in the side bar.
