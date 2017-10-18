@@ -19,5 +19,6 @@ Here's a list of some ways to try to avoid some common pitfalls.
  * concurrent(...)
  * result[key] = concurrent(...)
 * Never indirectly read objects that get assigned to by calls of the @concurrent function
+* You must directly call @concurrent functions by their name, calling references of @concurrent functions will confuse @synchronized
 
 
