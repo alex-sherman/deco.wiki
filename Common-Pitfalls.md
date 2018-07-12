@@ -9,9 +9,9 @@ Here's a list of some ways to try to avoid some common pitfalls.
 ## In the @concurrent decorator
 * Pass everything in, don't use global variables (may change in the future)
 * Only mutate things with square brackets, meaning avoid using the following
- * Attribute access like `obj.attribute = value`
- * Instance methods like `list.append`
- * Iteration using generators (instead pass in return value of the generator)
+  * Attribute access like `obj.attribute = value`
+  * Instance methods like `list.append`
+  * Iteration using generators (instead pass in return value of the generator)
 
 ## In the @synchronized decorator
 * Keep it simple, usually a single for loop is sufficient
