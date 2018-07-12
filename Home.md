@@ -15,7 +15,7 @@ General Usage
 
 Deco uses Python decorators to alter functions and make them execute concurrently or in parallel. It includes two decorators to facilitate concurrent programming. The first step in using deco is to identify a function that should execute in parallel and apply the `@concurrent` decorator to it. Take a look at the `@concurrent` page for more information on using this decorator on its own.
 
-The second step in using deco is to mark any functions that call `@concurrent` functions with the second decorator `@synchronized. Functions marked with `@synchronized` will by modified to make sure that all calls to `@concurrent` functions appropriately synchronized and have their results handled correctly. More information about how `@synchronized` works can be found on its page in the wiki.
+The second step in using deco is to mark any functions that call `@concurrent` functions with the second decorator `@synchronized`. Functions marked with `@synchronized` will by modified to make sure that all calls to `@concurrent` functions appropriately synchronized and have their results handled correctly. More information about how `@synchronized` works can be found on its page in the wiki.
 
 The following is an example usage of these two decorators which would be the ideal use case of deco.
 
