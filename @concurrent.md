@@ -10,11 +10,11 @@ def process(data):
 
 def process_data_set(data_set):
   concurrent_results = [process(data) for data in data_set]
-  results = [result.get() for result in concurrent_results]
+  results = [result.result() for result in concurrent_results]
   return results
 ```
 
-It's important to notice here that in the first line of `process_data_set` we don't call `.get()` on the results. It's critical that we initiate all the calls to `process` first, rather than waiting on each result one at a time.
+It's important to notice here that in the first line of `process_data_set` we don't call `.result()` on the results. It's critical that we initiate all the calls to `process` first, rather than waiting on each result one at a time.
 
 ### Simplified Usage
 If dealing with `conccurent_results` seems to complicated continue reading on the side bar section for `@sychronized` which can greatly simplify concurrent programming with deco.
